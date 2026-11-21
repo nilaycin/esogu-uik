@@ -43,15 +43,28 @@ export default function HakkimizdaPage() {
           </div>
 
           <p className="text-slate-700 text-base sm:text-lg leading-relaxed mb-4">
-            Eskişehir Osmangazi Üniversitesi Uluslararası İlişkiler Kulübü; küresel
-            siyaset, diplomasi, uluslararası hukuk ve güncel dünya meselelerine ilgi
-            duyan öğrencileri bir araya getiren bağımsız bir öğrenci topluluğudur.
+            Eskişehir Osmangazi Üniversitesi Uluslararası İlişkiler Kulübü; küresel siyaset, diplomasi, uluslararası hukuk ve güncel dünya meselelerine ilgi duyan öğrencileri bir araya getiren bağımsız bir öğrenci topluluğudur.
           </p>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-            Amacımız; yalnızca teorik bilgiyle sınırlı kalmayıp öğrencilerin analiz
-            yapma, tartışma kültürü edinme ve liderlik vasıflarını geliştirme
-            süreçlerine katkı sağlamaktır.
-          </p>
+            Amacımız, yalnızca teorik bilgiyle sınırlı kalmayıp öğrencilerin analiz yapma, eleştirel düşünme, tartışma kültürü edinme ve liderlik becerilerini geliştirmelerine katkı sağlamaktır. Uluslararası gelişmeleri birlikte değerlendiren, farklı fikirleri özgürce tartışan ve dünyaya çok yönlü bakabilen bir öğrenci topluluğu oluşturmayı hedefliyoruz.
+            </p>
+<p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+
+Bu doğrultuda; akademik etkinliklerden sosyal organizasyonlara, kültürel buluşmalardan sosyal sorumluluk projelerine kadar geniş bir alanda faaliyet gösteriyoruz.
+
+
+Düzenlediğimiz münazaralar, söyleşiler, workshoplar ve film geceleriyle öğrencilerin farklı bakış açıları kazanabilecekleri ortamlar oluşturuyoruz. Güncel uluslararası gelişmeleri ele aldığımız yayınlar ve dijital içeriklerle gündemi takip ediyor, bilgi ve analizlerimizi paylaşıyoruz. Sosyal sorumluluk projeleri, gönüllülük çalışmaları ve toplumsal farkındalık etkinlikleriyle de üniversite yaşamının ötesinde topluma katkı sunmayı amaçlıyoruz.
+</p>
+ 
+ <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+  
+  Bizim için kulüp olmak; yalnızca etkinliklere katılmak değil, birlikte üretmek, fikir geliştirmek, sorumluluk almak ve sürekli öğrenmektir.
+  
+  Düşünen, sorgulayan, üreten ve dünyaya yön veren bir neslin parçası olmak için buradayız.
+ </p>
+
+
+         
         </div>
       </div>
 

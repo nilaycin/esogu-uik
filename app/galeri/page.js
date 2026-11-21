@@ -16,7 +16,7 @@ const eventGroups = [
   },
   {
     id: "sinema-gecesi",
-    title: "Sinema Gecesi : No Man's Land",
+    title: "Movie Night : No Man's Land",
     date: "Ekim 2026",
     photos: [
       "/galeri/sinema-gecesi-1.jpg",
@@ -76,7 +76,7 @@ export default function GaleriPage() {
         <h1 className="text-4xl sm:text-5xl font-black text-[#0c2340] mt-3 tracking-tight">
           Galeri
         </h1>
-        <p className="text-base sm:text-xl font-semibold text-slate-600 mt-4 leading-snug">
+        <p className="text-base sm:text-xl font-semibold text-slate-600 mt-4 leading-snug max-w-2xl mx-auto">
           Birlikte ürettiğimiz, tartıştığımız ve paylaştığımız anlar.
         </p>
       </div>

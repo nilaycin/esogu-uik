@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-const sponsors = Array.from({ length: 20 }, (_, i) => i + 1)
+const sponsors = Array.from({ length: 21 }, (_, i) => i + 1)
   .filter((id) => id !== 8 && id !== 11)
   .map((id) => ({
     id,
@@ -37,7 +37,7 @@ export default function SponsorsPage() {
 
         {/* 3. LOGO VİTRİNİ (BENTO KARE KARTLAR) */}
         <div className="bg-white/60 backdrop-blur-md border border-slate-200/90 rounded-3xl p-6 sm:p-10 shadow-sm">
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 sm:gap-5">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 sm:gap-5">
             {sponsors.map((sponsor) => (
               <div
                 key={sponsor.id}

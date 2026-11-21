@@ -1,88 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 
-const focusAreas = [
-  {
-    title: "Eğitim",
-    desc: "Seminerler, paneller, workshoplar ve daha fazlası.",
-    tag: "Akademik",
-    icon: (
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className="w-8 h-8 text-[#0c2340]"
-      >
-        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-        <path d="M6 12v5c3 3 9 3 12 0v-5" />
-      </svg>
-    ),
-  },
-  {
-    title: "Sosyal Sorumluluk",
-    desc: "Topluma fayda sağlayan projeler ve farkındalık çalışmaları.",
-    tag: "Toplum",
-    icon: (
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className="w-8 h-8 text-[#0c2340]"
-      >
-        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-        <circle cx="9" cy="7" r="4" />
-        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-      </svg>
-    ),
-  },
-  {
-    title: "Kültür & Sanat",
-    desc: "Geziler, atölyeler ve kültürel etkileşim etkinlikleri.",
-    tag: "Kültür",
-    icon: (
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className="w-8 h-8 text-[#0c2340]"
-      >
-        <circle cx="12" cy="12" r="10" />
-        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
-        <path d="M2 12h20" />
-      </svg>
-    ),
-  },
-  {
-    title: "Kariyer & Ağ",
-    desc: "Sektör buluşmaları, mezun söyleşileri ve staj imkanları.",
-    tag: "Kariyer",
-    icon: (
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className="w-8 h-8 text-[#0c2340]"
-      >
-        <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
-        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
-      </svg>
-    ),
-  },
-];
-
 export default function HomePage() {
   return (
     <div className="relative min-h-screen w-full overflow-x-hidden flex flex-col justify-between">
@@ -155,29 +73,73 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* 4 ODAK KARTI */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-          {focusAreas.map((item, index) => (
-            <div
-              key={index}
-              className="bg-white/90 backdrop-blur-xs rounded-2xl p-5 sm:p-6 border border-slate-150 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1 text-center"
-            >
-              <div>
-                <div className="w-12 h-12 sm:w-14 sm:h-14 mx-auto mb-3 sm:mb-4 rounded-xl bg-slate-50 border border-slate-150 flex items-center justify-center group-hover:scale-110 group-hover:border-blue-200 group-hover:bg-blue-50/50 transition-all duration-300">
-                  {item.icon}
-                </div>
+        {/* ETKİNLİKLER TANITIM BANNER'I (CTA) */}
+        <Link
+          href="/etkinlikler"
+          className="group relative block max-w-5xl mx-auto rounded-3xl bg-white/85 backdrop-blur-md text-slate-900 p-6 sm:p-8 md:p-9 shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden border border-slate-200/90 hover:border-slate-300"
+        >
+          {/* Arka Plan Hafif Yumuşak Işık Efekti */}
+          <div className="absolute -top-24 -right-24 w-80 h-80 bg-blue-100/40 rounded-full blur-3xl pointer-events-none group-hover:bg-blue-200/40 transition-all duration-500" />
+          <div className="absolute -bottom-24 -left-24 w-80 h-80 bg-slate-100/60 rounded-full blur-3xl pointer-events-none" />
 
-                <h3 className="font-bold text-base sm:text-lg text-[#0c2340] mb-1.5 sm:mb-2 group-hover:text-blue-600 transition-colors">
-                  {item.title}
-                </h3>
+          <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8">
+            {/* Sol: Metin ve Aksiyon */}
+            <div className="flex-1 text-center md:text-left">
+              <h2 className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight leading-snug mb-2 sm:mb-3 text-[#0c2340]">
+                Simülasyonlardan Film Gecelerine, <br className="hidden sm:inline" />
+                <span className="text-blue-600">Dünyayı Birlikte Keşfediyoruz.</span>
+              </h2>
 
-                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                  {item.desc}
-                </p>
+              <p className="text-slate-600 text-xs sm:text-sm leading-relaxed max-w-lg mx-auto md:mx-0 mb-5 sm:mb-6 font-medium">
+                NATO simülasyonu, Ulusların Günü kültür buluşması, akademik münazaralar ve sosyal sorumluluk atölyeleriyle teoriyi pratiğe dönüştürüyoruz.
+              </p>
+
+              <div className="inline-flex items-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#0c2340] group-hover:bg-blue-900 text-white font-semibold text-xs sm:text-sm transition-all duration-200 shadow-sm hover:shadow">
+                <span>Etkinlikleri Gör</span>
+                <span>→</span>
               </div>
             </div>
-          ))}
-        </div>
+
+            {/* Sağ: Üst Üste Binen Afiş Önizlemeleri (Yığın Efekti) */}
+            <div className="shrink-0 relative w-44 sm:w-52 h-56 sm:h-64 flex items-center justify-center select-none">
+              {/* 3. Afiş (En arkada) */}
+              <div
+                className="absolute w-32 sm:w-38 aspect-3/4 rounded-xl overflow-hidden shadow-md border border-slate-200/90 opacity-70 transition-transform duration-500 group-hover:rotate-8 group-hover:translate-x-3"
+                style={{ transform: "rotate(6deg) translate(12px, 8px)" }}
+              >
+                <img
+                  src="/etkinlikler/movie-night.jpg"
+                  alt="Movie Night Afişi"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+
+              {/* 2. Afiş (Ortada) */}
+              <div
+                className="absolute w-32 sm:w-38 aspect-3/4 rounded-xl overflow-hidden shadow-lg border border-slate-200/90 opacity-90 transition-transform duration-500 group-hover:-rotate-6 group-hover:-translate-x-3"
+                style={{ transform: "rotate(-3deg) translate(-6px, 3px)" }}
+              >
+                <img
+                  src="/etkinlikler/uluslarin-gunu.jpg"
+                  alt="Ulusların Günü Afişi"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+
+              {/* 1. Afiş (Önde, Ana Odak) */}
+              <div
+                className="relative z-10 w-32 sm:w-38 aspect-3/4 rounded-xl overflow-hidden shadow-xl border-2 border-white transition-transform duration-500 group-hover:scale-105 group-hover:rotate-1"
+                style={{ transform: "rotate(1deg)" }}
+              >
+                <img
+                  src="/etkinlikler/nato-simulasyonu.jpg"
+                  alt="NATO Simülasyonu Afişi"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </Link>
 
       </div>
     </div>

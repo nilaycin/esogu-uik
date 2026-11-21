@@ -9,6 +9,7 @@ const navLinks = [
   { name: "Yönetim", href: "/yonetim" },
   { name: "Etkinlikler", href: "/etkinlikler" },
   { name: "Galeri", href: "/galeri" },
+  { name: "Küresel Perspektif", href: "/kureselperspektif" },
   { name: "Sponsorlarımız", href: "/sponsorlarimiz" },
   { name: "İletişim", href: "/iletisim" },
 ];
@@ -64,7 +65,7 @@ export default function Navbar() {
         </div>
 
         {/* Orta Alan: Masaüstü Sayfa Linkleri */}
-        <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
+        <nav className="hidden lg:flex items-center gap-1 xl:gap-1">
           {navLinks.map((link) => (
             <Link
               key={link.href}
