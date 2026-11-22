@@ -1,11 +1,9 @@
 import Link from "next/link";
 
-const sponsors = Array.from({ length: 21 }, (_, i) => i + 1)
-  .filter((id) => id !== 8 && id !== 11)
-  .map((id) => ({
-    id,
-    logo: `/sponsorlar/sponsor-${id}.png`,
-  }));
+const sponsors = Array.from({ length: 20 }, (_, i) => i + 1).map((id) => ({
+  id,
+  logo: `/sponsorlar/sponsor-${id}.png`,
+}));
 
 export const metadata = {
   title: "Sponsorlarımız | ESOGÜ Uluslararası İlişkiler Kulübü",
