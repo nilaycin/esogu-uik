@@ -1,5 +1,14 @@
 import Link from "next/link";
 import Image from "next/image";
+import { kureselPerspektifYazilari } from "../data/kureselPerspektif";
+
+const oneCikanYazilar = kureselPerspektifYazilari.slice(0, 3);
+
+const kartEfektleri = [
+  "z-30 shadow-md md:-rotate-1 md:group-hover:rotate-0",
+  "z-20 mt-2 md:-mt-12 md:scale-[0.96] md:rotate-2 md:opacity-90 shadow-sm md:group-hover:mt-2 md:group-hover:scale-100 md:group-hover:rotate-0 md:group-hover:opacity-100 md:group-hover:shadow-md",
+  "z-10 mt-2 md:-mt-12 md:scale-[0.92] md:-rotate-2 md:opacity-80 shadow-xs md:group-hover:mt-2 md:group-hover:scale-100 md:group-hover:rotate-0 md:group-hover:opacity-100 md:group-hover:shadow-md",
+];
 
 export default function HomePage() {
   return (
@@ -73,70 +82,53 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* ETKİNLİKLER TANITIM BANNER'I (CTA) */}
+        {/* KÜRESEL PERSPEKTİF TANITIM BANNER'I (CTA) */}
         <Link
-          href="/etkinlikler"
-          className="group relative block max-w-5xl mx-auto rounded-3xl bg-white/85 backdrop-blur-md text-slate-900 p-6 sm:p-8 md:p-9 shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden border border-slate-200/90 hover:border-slate-300"
+          href="/kureselperspektif"
+          className="group relative block max-w-4xl mx-auto rounded-3xl bg-white/85 backdrop-blur-md text-slate-900 p-5 sm:p-6 md:px-8 md:py-6 shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden border border-slate-200/90 hover:border-slate-300"
         >
           {/* Arka Plan Hafif Yumuşak Işık Efekti */}
           <div className="absolute -top-24 -right-24 w-80 h-80 bg-blue-100/40 rounded-full blur-3xl pointer-events-none group-hover:bg-blue-200/40 transition-all duration-500" />
           <div className="absolute -bottom-24 -left-24 w-80 h-80 bg-slate-100/60 rounded-full blur-3xl pointer-events-none" />
 
-          <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8">
+          <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-7">
             {/* Sol: Metin ve Aksiyon */}
             <div className="flex-1 text-center md:text-left">
-              <h2 className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight leading-snug mb-2 sm:mb-3 text-[#0c2340]">
-                Simülasyonlardan Film Gecelerine, <br className="hidden sm:inline" />
-                <span className="text-blue-600">Dünyayı Birlikte Keşfediyoruz.</span>
+              <h2 className="text-xl sm:text-2xl lg:text-[28px] font-black tracking-tight leading-snug mb-2 text-[#0c2340]">
+                Küresel Perspektif, <br className="hidden sm:inline" />
+                <span className="text-blue-600">Dünyayı Analizlerle Okuyoruz.</span>
               </h2>
 
-              <p className="text-slate-600 text-xs sm:text-sm leading-relaxed max-w-lg mx-auto md:mx-0 mb-5 sm:mb-6 font-medium">
-                NATO simülasyonu, Ulusların Günü kültür buluşması, akademik münazaralar ve sosyal sorumluluk atölyeleriyle teoriyi pratiğe dönüştürüyoruz.
+              <p className="text-slate-600 text-xs sm:text-sm leading-relaxed max-w-md mx-auto md:mx-0 mb-4 sm:mb-5 font-medium">
+                İklim diplomasisinden dijital güvenliğe, ekonomik yaptırımlardan uluslararası düzene kadar kulüp üyelerimizin kaleme aldığı güncel analizleri keşfedin.
               </p>
 
               <div className="inline-flex items-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#0c2340] group-hover:bg-blue-900 text-white font-semibold text-xs sm:text-sm transition-all duration-200 shadow-sm hover:shadow">
-                <span>Etkinlikleri Gör</span>
+                <span>Yazıları Oku</span>
                 <span>→</span>
               </div>
             </div>
 
-            {/* Sağ: Üst Üste Binen Afiş Önizlemeleri (Yığın Efekti) */}
-            <div className="shrink-0 relative w-44 sm:w-52 h-56 sm:h-64 flex items-center justify-center select-none">
-              {/* 3. Afiş (En arkada) */}
-              <div
-                className="absolute w-32 sm:w-38 aspect-3/4 rounded-xl overflow-hidden shadow-md border border-slate-200/90 opacity-70 transition-transform duration-500 group-hover:rotate-8 group-hover:translate-x-3"
-                style={{ transform: "rotate(6deg) translate(12px, 8px)" }}
-              >
-                <img
-                  src="/etkinlikler/movie-night.jpg"
-                  alt="Movie Night Afişi"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-
-              {/* 2. Afiş (Ortada) */}
-              <div
-                className="absolute w-32 sm:w-38 aspect-3/4 rounded-xl overflow-hidden shadow-lg border border-slate-200/90 opacity-90 transition-transform duration-500 group-hover:-rotate-6 group-hover:-translate-x-3"
-                style={{ transform: "rotate(-3deg) translate(-6px, 3px)" }}
-              >
-                <img
-                  src="/etkinlikler/uluslarin-gunu.jpg"
-                  alt="Ulusların Günü Afişi"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-
-              {/* 1. Afiş (Önde, Ana Odak) */}
-              <div
-                className="relative z-10 w-32 sm:w-38 aspect-3/4 rounded-xl overflow-hidden shadow-xl border-2 border-white transition-transform duration-500 group-hover:scale-105 group-hover:rotate-1"
-                style={{ transform: "rotate(1deg)" }}
-              >
-                <img
-                  src="/etkinlikler/nato-simulasyonu.jpg"
-                  alt="NATO Simülasyonu Afişi"
-                  className="w-full h-full object-cover"
-                />
-              </div>
+            {/* Sağ: İlk 3 Yazı Başlığı (Üst üste durur, üzerine gelince kutu uzamadan açılarak tüm başlıkları gösterir) */}
+            <div className="shrink-0 w-full md:w-[340px] lg:w-[370px] md:h-[252px] flex flex-col justify-center select-none">
+              {oneCikanYazilar.map((yazi, index) => (
+                <div
+                  key={yazi.id}
+                  className={`relative bg-white rounded-2xl border border-slate-200/90 group-hover:border-blue-200/90 px-4 py-2.5 transition-all duration-500 ease-out ${kartEfektleri[index]}`}
+                >
+                  <div className="flex items-center justify-between gap-2 text-[11px] mb-0.5">
+                    <span className="font-mono font-bold text-blue-600">
+                      {yazi.numara} — {yazi.kategori}
+                    </span>
+                    <span className="text-slate-400 font-medium">
+                      {yazi.okumaSuresi}
+                    </span>
+                  </div>
+                  <h3 className="font-serif text-xs sm:text-sm font-bold text-[#0c2340] leading-snug line-clamp-2">
+                    {yazi.baslik}
+                  </h3>
+                </div>
+              ))}
             </div>
           </div>
         </Link>
