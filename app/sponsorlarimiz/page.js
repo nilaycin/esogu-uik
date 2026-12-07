@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-const sponsors = Array.from({ length: 22 }, (_, i) => i + 1).map((id) => ({
+const sponsors = Array.from({ length: 26 }, (_, i) => i + 1).map((id) => ({
   id,
   logo: `/sponsorlar/sponsor-${id}.png`,
 }));
