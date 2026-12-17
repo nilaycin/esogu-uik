@@ -3,6 +3,18 @@
 import { useState } from "react";
 
 const eventGroups = [
+   
+  {
+    id: "munazara",
+    title: "UİK Münazara'26",
+    date: "Aralık 2026",
+    photos: [
+      "/galeri/munazara-1.JPG",
+      "/galeri/munazara-2.JPG",
+      "/galeri/munazara-3.JPG",
+      "/galeri/munazara-4.JPG",
+    ],
+  },
   {
     id: "kedi-boyama",
     title: "Kedi Evi Boyama ve Sağlamlaştırma Etkinliğimizden Fotoğraflar",
